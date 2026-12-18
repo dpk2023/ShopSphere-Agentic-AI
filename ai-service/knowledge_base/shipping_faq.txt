@@ -1,0 +1,14 @@
+
+SHIPPING AND DELIVERY FAQ
+
+Q: How can I track my order?
+A: Customers can ask the ShopSphere AI assistant for their current order status.
+
+Q: Where can I find my delivery date?
+A: Delivery date information should be shown only when available from the backend.
+
+Q: My order is delayed. What should I do?
+A: Customers can contact ShopSphere Support by creating a support ticket.
+
+Q: Can I cancel a shipped order?
+A: The current cancellation feature allows cancellation only for Placed or Processing orders.

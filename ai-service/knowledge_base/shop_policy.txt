@@ -1,0 +1,17 @@
+
+SHOPSPHERE CANCELLATION POLICY
+
+1. Customers can cancel orders only when their status is Placed or Processing.
+2. Orders that are Shipped or Delivered cannot be cancelled through the cancellation feature.
+3. Customers must be authenticated to cancel an order.
+4. Order cancellation is performed through the ShopSphere backend API.
+5. The AI assistant must never claim an order is cancelled unless the backend confirms it.
+
+SHOPSPHERE RETURN AND REFUND POLICY
+
+1. Return or refund requests are allowed only for Delivered orders.
+2. Customers can request a Refund or Replacement.
+3. Customers must be authenticated to submit a return or refund request.
+4. The backend validates and processes the request.
+5. The AI assistant must never claim that a refund has been processed just because a request was submitted.
+6. The customer should receive confirmation only after the backend successfully accepts the request.

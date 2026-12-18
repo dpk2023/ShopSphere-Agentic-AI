@@ -1,0 +1,17 @@
+
+SHOPSPHERE GENERAL FAQ
+
+Q: What is ShopSphere?
+A: ShopSphere is an e-commerce platform where customers can browse products and place orders.
+
+Q: How can I contact customer support?
+A: Customers can use the ShopSphere AI assistant to create a support ticket.
+
+Q: Does ShopSphere AI support multiple languages?
+A: Yes. The AI assistant supports English, Hindi and Hinglish.
+
+Q: Can the AI assistant access my orders?
+A: Yes, authenticated customers can ask the AI assistant about their own orders.
+
+Q: Is login required for order-related operations?
+A: Yes. Customers must be authenticated for accessing their orders and performing order-related operations.
